@@ -1,6 +1,6 @@
 # Mouaid Marzouki
 
-Software engineering student at the Faculty of Sciences of Bizerte, Tunisia (graduating 2028). I build machine learning systems and the backends that serve them, with a focus on speech and language AI for Tunisian Darija.
+Software engineering student at the Faculty of Sciences of Bizerte, Tunisia (graduating 2028). I build machine learning systems and the backends that serve them: speech and NLP models, LLM agents and production APIs.
 
 **Looking for a machine learning engineering internship for June to August 2027.** Open to relocation and remote.
 
